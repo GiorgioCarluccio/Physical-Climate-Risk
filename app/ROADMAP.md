@@ -30,3 +30,6 @@ This document outlines the planned enhancements for the Physical Climate Risk Pr
 - **Security Audit**: Review authentication and authorization flows for data access.
 - **Encryption**: Ensure all cached data (Parquet/Excel) follows enterprise encryption standards.
 - **Secrets Management**: Move all configuration (host, tokens) into **Databricks Secrets** or Vault instead of `.databrickscfg`.
+
+### Data Access
+- **Chore Data Assets**: replace .xlsx with .csv and standardize access to production data.
